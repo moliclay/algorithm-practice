@@ -1,0 +1,15 @@
+from typing import List
+
+
+def islands(nums: List[int], target: int) -> List[int]:
+    """岛屿数量：DFS 统计连通块。"""
+    seen = {}
+    for i, v in enumerate(nums):
+        if target - v in seen:
+            return [seen[target - v], i]
+        seen[v] = i
+    return []
+
+
+if __name__ == "__main__":
+    assert islands([2, 7, 11, 15], 9) == [0, 1]

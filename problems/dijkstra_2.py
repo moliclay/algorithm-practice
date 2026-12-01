@@ -12,3 +12,5 @@ def dijkstra(items):
 
 if __name__ == "__main__":
     print(dijkstra([[1, 3], [2, 6], [8, 10]]))
+
+# 复杂度见题解注释。

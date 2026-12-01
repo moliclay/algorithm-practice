@@ -14,3 +14,5 @@ def quick_sort(s: str) -> int:
 
 if __name__ == "__main__":
     assert quick_sort("abcabcbb") == 3
+
+# 复杂度见题解注释。

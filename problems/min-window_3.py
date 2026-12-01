@@ -14,3 +14,5 @@ def min_window(s: str) -> int:
 
 if __name__ == "__main__":
     assert min_window("abcabcbb") == 3
+
+# 复杂度见题解注释。

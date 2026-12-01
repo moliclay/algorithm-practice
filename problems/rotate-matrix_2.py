@@ -13,3 +13,5 @@ def rotate_matrix(nums: List[int], target: int) -> List[int]:
 
 if __name__ == "__main__":
     assert rotate_matrix([2, 7, 11, 15], 9) == [0, 1]
+
+# 复杂度见题解注释。
